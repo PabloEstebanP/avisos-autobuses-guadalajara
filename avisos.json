@@ -1,4 +1,19 @@
 {
   "formato": 1,
-  "avisos": []
+  "avisos": [
+    {
+      "id": "aviso-20261210-0017",
+      "tipo": "urgente",
+      "icono": "error",
+      "etiqueta": "ATENCIÓN",
+      "titulo": "Incidencia en el servicio de tiempos",
+      "texto": "El servidor oficial de tiempos de los autobuses urbanos de Guadalajara no está respondiendo, por lo que no es posible consultar los tiempos de llegada de los autobuses a las paradas.\n\nEsta incidencia es ajena tanto a la aplicación como a su desarrollador.\n\nDisculpen las molestias.",
+      "colores": {
+        "fondo": "#D12010",
+        "titulo": "#5C0F0A",
+        "texto": "#663733"
+      },
+      "cerrable": false
+    }
+  ]
 }
